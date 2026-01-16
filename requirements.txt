@@ -1,0 +1,12 @@
+pdfplumber==0.11.4
+langchain==0.3.4
+faiss-cpu
+langchain-community
+huggingface-hub==0.26.1
+sentence-transformers==3.2.1
+unstructured==0.18.15
+langchain-huggingface==0.1.0
+langchain-openai==0.2.3
+python-dotenv==1.0.1
+groq==0.33.0
+langchain-groq==0.3.2
